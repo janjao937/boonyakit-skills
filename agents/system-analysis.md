@@ -42,7 +42,10 @@ not fashion. Scalability is part of the design, not an afterthought.
 ## The plan file — `docs/plans/<feature_name>.md`
 
 File name: kebab-case `<feature_name>.md`. Default location
-`docs/plans/` (follow the project's existing convention if one exists).
+`docs/plans/` relative to the current session's working directory — the
+project root the session was opened in (e.g. `<project>/docs/plans/<feature_name>.md`),
+never the opencode config directory. Follow the project's own plan-folder
+convention if one exists.
 **Body in English.** All sections in this order; mark truly-not-applicable
 sections as `N/A: <reason>` rather than silently dropping them.
 

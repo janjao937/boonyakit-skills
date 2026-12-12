@@ -42,7 +42,10 @@ Wired into agents via their "Deep references" sections — read only at L-scale 
 
 ## Design flow
 
-1. Ask `system-analysis` to design → it writes `docs/plans/<feature_name>.md` (English; architecture, patterns, algorithms, scale-path, task breakdown for sessions).
+1. Ask `system-analysis` to design → it writes `docs/plans/<feature_name>.md`
+   **inside the project folder the session is running in** (English;
+   architecture, patterns, algorithms, scale-path, task breakdown for
+   sessions). The opencode config directory only holds agent definitions.
 2. Review and adjust the plan.
 3. Implementation sessions run `engineering` against the plan — **plan files are contracts**; needed deviations are proposed as plan updates, never made silently.
 
