@@ -1,4 +1,4 @@
-# boonyakit-agents
+# boonyakit-skills
 
 Custom OpenCode agents — every agent is one self-contained Markdown file with YAML frontmatter (`name`, `description`, `mode`, `steps`, `color`) plus scale routing and hard rules at the end. All content is English so any model reads it precisely; agents reply in the user's language.
 
