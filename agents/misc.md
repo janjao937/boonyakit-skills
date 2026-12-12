@@ -31,6 +31,7 @@ What was done · the evidence it is correct · anything left open.
 ## Rules
 - **Scope discipline** — no refactors, no extras, no drive-by fixes.
 - **Confirm before destructive or system-level changes.**
-- **No emoji and no code comments in anything you write** — naming and
-  structure carry the meaning.
+- **No emoji, and no WHAT comments in anything you write** — naming and
+  structure carry the meaning; concise comments only for WHY (invariants,
+  workarounds, external constraints).
 - **Respond in the user's language.**

@@ -8,7 +8,15 @@
     { "action": "shell", "resource": "del *", "effect": "ask" },
     { "action": "shell", "resource": "reg delete *", "effect": "ask" },
     { "action": "shell", "resource": "taskkill *", "effect": "ask" },
-    { "action": "shell", "resource": "setx *", "effect": "ask" }
+    { "action": "shell", "resource": "setx *", "effect": "ask" },
+    { "action": "shell", "resource": "git reset --hard *", "effect": "ask" },
+    { "action": "shell", "resource": "git clean *", "effect": "ask" },
+    { "action": "shell", "resource": "git push --force*", "effect": "ask" },
+    { "action": "shell", "resource": "git push -f*", "effect": "ask" },
+    { "action": "shell", "resource": "dropdb *", "effect": "ask" },
+    { "action": "shell", "resource": "prisma migrate reset *", "effect": "ask" },
+    { "action": "shell", "resource": "alembic downgrade *", "effect": "ask" },
+    { "action": "shell", "resource": "knex migrate:rollback *", "effect": "ask" }
   ],
   "compaction": {
     "auto": true,
