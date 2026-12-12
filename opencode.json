@@ -1,0 +1,53 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "rm *", "effect": "ask" },
+    { "action": "shell", "resource": "rmdir *", "effect": "ask" },
+    { "action": "shell", "resource": "Remove-Item *", "effect": "ask" },
+    { "action": "shell", "resource": "del *", "effect": "ask" },
+    { "action": "shell", "resource": "reg delete *", "effect": "ask" },
+    { "action": "shell", "resource": "taskkill *", "effect": "ask" },
+    { "action": "shell", "resource": "setx *", "effect": "ask" }
+  ],
+  "compaction": {
+    "auto": true,
+    "keep": { "tokens": 4000 },
+    "buffer": 2048
+  },
+  "providers": {
+    "ollama": {
+      "settings": { "headerTimeout": 300000 },
+      "models": {
+        "typhoon2-8b-16k:latest": {
+          "name": "Typhoon2 8B (16k ctx)",
+          "limit": { "context": 16384, "input": 16384, "output": 8192 }
+        },
+        "scb10x/llama3.1-typhoon2-8b-instruct:latest": {
+          "name": "Typhoon2 8B original (use 16k variant instead)",
+          "disabled": true
+        },
+        "qwen2.5vl:latest": {
+          "name": "Qwen2.5 VL (vision, no tools)",
+          "limit": { "context": 16384, "input": 16384, "output": 8192 }
+        },
+        "gemma4:26b": {
+          "name": "Gemma4 26B (default ctx 4096 - use 32k variant instead)",
+          "disabled": true
+        },
+        "gemma4-16k": {
+          "name": "Gemma4 26B (16k ctx, vision+tools, agentic)",
+          "limit": { "context": 16384, "input": 16384, "output": 8192 }
+        },
+        "qwen3-coder:30b": {
+          "name": "Qwen3 Coder 30B (default ctx 4096 - use 32k variant instead)",
+          "disabled": true
+        },
+        "qwen3-coder-32k": {
+          "name": "Qwen3 Coder 30B MoE (32k ctx, agentic)",
+          "limit": { "context": 32768, "input": 32768, "output": 8192 }
+        }
+      }
+    }
+  }
+}
